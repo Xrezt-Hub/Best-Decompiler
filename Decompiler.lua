@@ -489,7 +489,7 @@ local function scanAndDecompile()
  local results = {}
  
  local function processInstance(inst)
- 	-- FIX: Check if SourceBytecode exists before accessing it
+	-- FIX: Check if SourceBytecode exists before accessing it
 	if inst:IsA("LuaSourceContainer") or inst:IsA("ModuleScript") then
 		local bc = inst.SourceBytecode
 		if bc and #bc > 0 then
